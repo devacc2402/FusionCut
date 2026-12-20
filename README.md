@@ -1,43 +1,30 @@
-# FusionCut
+# FusionCut — Free Video Editor for Windows, Android & Web
 
-A fast, GPU-accelerated multi-track keyframe video editor for **Windows**, **Android**, **iOS**, and **Web**.
+A fast, GPU-accelerated, multi-track keyframe video editor with **810 effects** — Sapphire, Boris FX Continuum (BCC) and After Effects-style effects, plus a Magic Bullet Looks-style color grading builder.
 
-> **Download:** Grab the latest installers and app packages from the [**Releases**](../../releases) tab.
-
----
+**Download:** latest Windows installer and Android APK from the [Releases](../../releases) tab. Website: https://fusioncut.vercel.app
 
 ## Features
+- **810 GPU effects** — glow, blur, distort, stylize, transitions and more, all keyframeable
+- **Looks Builder** — 39 color-grading tools, 132 presets, scopes, LUT support
+- **Multi-track timeline** — video, image, audio, text and shape layers, beat markers with snapping, adjustment layers, track mattes, precomps
+- **Keyframes & Graph Editor** — AE-style velocity/value graphs, easing, parenting and nulls
+- **Tracking & stabilization** — Track Motion, Face Tracking, Warp Stabilizer, time remapping with smooth slow-mo and motion blur
+- **Masking & shapes** — 8 masks per clip, shape layers with Trim Paths and Repeater, all 38 AE blending modes
+- **MP4 export** — H.264/AAC, work-area export, portable `.fcp` project files
+- **Two native-feeling UIs** — After Effects-style panels on desktop, CapCut-style touch UI on mobile
 
-- **Multi-Track Timeline** — Arrange video, image, audio, text, and shape layers across tracks with drag-and-drop editing, edge trimming, playhead splitting, track mute/visibility toggles, zoom, and undo/redo.
-- **Keyframes & Easing** — Animate position, scale, rotation, opacity, text size & color, shape geometry & fill, color adjustments (brightness, contrast, saturation), and audio volume with `Linear`, `Ease In`, `Ease Out`, and `Ease In-Out` curves.
-- **Fast Scrubbing & Cached Preview** — Hardware-accelerated frame decoding and background WebGL2 pre-rendering with a timeline cache indicator for smooth scrubbing and playback.
-- **Hardware-Accelerated MP4 Export** — Export H.264/AAC `.mp4` videos at full project resolution with mixed multi-track audio.
-- **Portable `.fcp` Project Files** — Save and share self-contained `.fcp` project files with all media, clips, transforms, and keyframes bundled inside.
-- **Adaptive Desktop & Mobile UI** — Resizable multi-panel studio layout on desktop/tablets and a touch-first editor on phones.
+## Downloads
+| Platform | Package |
+| --- | --- |
+| Windows (x64) | Installer (`.exe`) from Releases |
+| Android | APK from Releases |
+| Web | https://fusioncut.vercel.app |
 
----
+iOS is not available yet (no Apple signing).
 
-## Downloads & Installation
-
-All official builds are published under [**Releases**](../../releases):
-
-| Platform | Package | Notes |
-| --- | --- | --- |
-| **Windows (x64)** | Installer (`.exe`) & Portable (`.exe`) | Signed Windows desktop build |
-| **Android** | Signed `.apk` | Enable *Install unknown apps* if sideloading |
-| **iOS** | `.ipa` | Install via AltStore, SideStore, or Xcode/Apple Configurator |
-
----
-
-## Feedback & Bug Reports
-
-If you run into a bug or installer issue, please open an issue in this repository and include:
-- Your OS / device and FusionCut version
-- Steps to reproduce the issue
-- Screenshots or error messages, if applicable
-
----
+## Feedback
+Open an issue with your OS/device, FusionCut version, and steps to reproduce.
 
 ## License
-
-FusionCut is **closed-source / proprietary software**. Source code is not publicly available. All rights reserved.
+FusionCut is closed-source / proprietary software. All rights reserved.
